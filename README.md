@@ -22,10 +22,10 @@ The first run takes a minute while Xcode builds the app. After that, the game op
 - The board has nine squares. X goes first.
 - Click a square, and the mark of the player whose turn it is goes there.
 - After each click, the turn passes to the other player.
+- A player can click a square that is already taken. The mark in that square changes.
 
 ## What the game does not do yet
 
-- A player can click a square that is already taken. The mark in that square changes.
 - The game does not notice three in a row, so nobody ever wins.
 - The game does not notice a full board. After nine clicks, the turns still change.
 - There is no button to start a new game. To play again, quit the game and run it again.
